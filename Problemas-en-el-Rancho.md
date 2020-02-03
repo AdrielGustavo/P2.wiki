@@ -1,14 +1,14 @@
 # Game Design Document 
 
 ## Equipo de producción
-Game Design: Valentina Figueroa Arisio, Carolina Massa
-Level Design: Leandro Pensado, Leonardo Rajoy, Valentina Figueroa Arisio, Florencia Gonzalez 
-Artistas: Leandro Pensado, Leonardo Rajoy, Valentina Figueroa Arisio, Florencia Gonzalez
-Artista digital: Florencia Gonzalez
-Programadores: Adriel Monzón, Matias Rios, Ignacio Peralta  
-Análisis y desarrollo: Matias Rios
-Diseño de la interfaz: Mauricio Adriel Silva
-Sonido y Música: Leandro Pensado, Leonardo Rajoy, Valentina Figueroa Arisio
+**Game Design:** Valentina Figueroa Arisio, Carolina Massa
+**Level Design**: Leandro Pensado, Leonardo Rajoy, Valentina Figueroa Arisio, Florencia Gonzalez 
+**Artistas**: Leandro Pensado, Leonardo Rajoy, Valentina Figueroa Arisio, Florencia Gonzalez
+**Artista digital**: Florencia Gonzalez
+**Programadores**: Adriel Monzón, Matias Rios, Ignacio Peralta  
+**Análisis y desarrollo**: Matias Rios
+**Diseño de la interfaz**: Mauricio Adriel Silva
+**Sonido y Música**: Leandro Pensado, Leonardo Rajoy, Valentina Figueroa Arisio
 
 ## Descripción
 Problemas en el Rancho es un juego diseñado para PC que consiste en reparar los objetos de una casa antes de que se termine el tiempo.
